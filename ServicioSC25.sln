@@ -7,6 +7,16 @@ Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "serviciosc25.client", "serv
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServicioSC25.Server", "ServicioSC25.Server\ServicioSC25.Server.csproj", "{74414F4E-783D-447E-95D4-6E83AD52F468}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{212E5AC8-89F9-4484-B51F-81A5BEB38321}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobsData", "JobsData\JobsData.csproj", "{9B12BA51-3207-477C-A3E3-6072BC01DAAE}"
+	ProjectSection(ProjectDependencies) = postProject
+		{212E5AC8-89F9-4484-B51F-81A5BEB38321} = {212E5AC8-89F9-4484-B51F-81A5BEB38321}
+		{74414F4E-783D-447E-95D4-6E83AD52F468} = {74414F4E-783D-447E-95D4-6E83AD52F468}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dtos", "Dtos\Dtos.csproj", "{6D44FD6D-F5F0-41D7-A752-F66CC76D99CB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,6 +33,18 @@ Global
 		{74414F4E-783D-447E-95D4-6E83AD52F468}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{74414F4E-783D-447E-95D4-6E83AD52F468}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{74414F4E-783D-447E-95D4-6E83AD52F468}.Release|Any CPU.Build.0 = Release|Any CPU
+		{212E5AC8-89F9-4484-B51F-81A5BEB38321}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{212E5AC8-89F9-4484-B51F-81A5BEB38321}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{212E5AC8-89F9-4484-B51F-81A5BEB38321}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{212E5AC8-89F9-4484-B51F-81A5BEB38321}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B12BA51-3207-477C-A3E3-6072BC01DAAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B12BA51-3207-477C-A3E3-6072BC01DAAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B12BA51-3207-477C-A3E3-6072BC01DAAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B12BA51-3207-477C-A3E3-6072BC01DAAE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D44FD6D-F5F0-41D7-A752-F66CC76D99CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D44FD6D-F5F0-41D7-A752-F66CC76D99CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D44FD6D-F5F0-41D7-A752-F66CC76D99CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D44FD6D-F5F0-41D7-A752-F66CC76D99CB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

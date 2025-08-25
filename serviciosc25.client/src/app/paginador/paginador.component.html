@@ -1,0 +1,5 @@
+<div class="paginador">
+	<button class="btn" (click)="prevPage()" [disabled]="page === 1">Anterior</button>
+	<span class="page-info">Página {{ page }}</span>
+	<button class="btn" (click)="nextPage()">Siguiente</button>
+</div>

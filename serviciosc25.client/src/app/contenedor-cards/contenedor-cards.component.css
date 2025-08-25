@@ -1,0 +1,14 @@
+ .contenedor-cards {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2rem;
+	margin: 2rem auto;
+	max-width: 600px;
+}
+
+.loading {
+	font-size: 1.2rem;
+	color: #3182ce;
+	margin: 2rem 0;
+}

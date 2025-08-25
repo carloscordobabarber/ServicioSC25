@@ -1,0 +1,7 @@
+<div class="contenedor-cards">
+	<div *ngIf="isLoading" class="loading">Cargando...</div>
+	<ng-container *ngIf="!isLoading">
+		<app-cards *ngFor="let job of jobs" [job]="job"></app-cards>
+		<app-paginador [page]="page" [pageSize]="pageSize" (pageChange)="onPageChange($event)"></app-paginador>
+	</ng-container>
+</div>
